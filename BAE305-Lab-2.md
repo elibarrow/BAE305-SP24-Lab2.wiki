@@ -158,7 +158,7 @@ Using the DMM we measured the voltage drop across all the resistors.
 
 
 **Discussion Question 1: How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out?**
-Using the equation P=IV with P=power, I=Current, and V=Voltage, we find $P_1$=-1.146 mW, $P_2$=1.392 mW, $P_3$=3.08 mW, and $P_4$=0.388 mW. For branches, $P_B1$=-1.146 mW, $P_B2$=4.472 mW, and $P_B2$=0.388 mW.  $P_T$=3.714 mW and $P_In$ < $P_Out$.
+Using the equation P=IV with P=power, I=Current, and V=Voltage, we find $P_1$=-1.146 mW, $P_2$=1.392 mW, $P_3$=3.08 mW, and $P_4$=0.388 mW. For branches, Branch $P_1$=-1.146 mW, Branch $P_2$=4.472 mW, and Branch $P_3$=0.388 mW. $P_T$=3.714 mW and $P_I$ < $P_O$.
 
 #### Part 2.3 - Thevenin
 Thevenin’s Theorem states that all linear circuits, regardless of the number of components, can be expressed as a circuit with one equivalent voltage source and one equivalent resistance. 
@@ -195,6 +195,9 @@ We then calculated $R_T$, $V_T$, $I_N$, $V_L$ and $I_L$ using the previously mea
 **Discussion Question 2: Does $I_T$ = $I_L$?**
 
 In this circuit that we were given the way that $I_T$ would be calculated would be to insert the load resistor back into the circuit, and then calculate the current running through the load by using Ohm's law using the Thevenin voltage and load resistor value. This would give you the Thevenin current, in the lab questions we were asked to calculate $I_L$ as well, and the previous steps listed above are what procedure was followed to get the value for $I_L$. So the answer to this discussion question is YES, $I_T$ = $I_L$.
+
+## Outcome and Conclusion
+The outcome of the lab was voltage and current were able to be measured and calculated in a series circuit and a parallel circuit. The calculations for voltage and current were able to be completed through KVL and KCL laws. Thevenin Theorems were also applied to calculate $V_L$ and $I_L$ for the parallel circuit. The last outcome of the lab was a circuit was soldered successfully and used as the series circuit in the lab. This lab concluded that KVL, KCL, and Thevenin laws can be applied to either a parallel or series circuit to properly analyze circuits. If these laws are applied properly elements within the circuit can become known and be used to predict and explain values in real-world circuits. However, due to our group's inexperience, some of the calculations in the lab may not be correct compared to their real-world measurements which were taken with the DMM. Another conclusion from this lab is soldering components to a solder breadboard is a viable method to create more structurally sound circuits in the real-world.
 
 
 
