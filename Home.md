@@ -1,1 +1,1 @@
-Welcome to the BAE305-SP24-Lab2 wiki!
+You can access the BAE305 Lab 2 document by selecting it on the right side of this page.
